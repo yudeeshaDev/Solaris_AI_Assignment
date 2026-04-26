@@ -1,0 +1,34 @@
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+
+.env
+.env.*.local
+
+# --- Local Chroma index  ---
+.chroma/
+
+# --- Node / Vite (ui/) ---
+ui/node_modules/
+ui/dist/
+ui/.vite/
+
+# --- OS & editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
